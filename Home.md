@@ -10,3 +10,4 @@ A database is composed of an XML file and images. All data and links to images a
 
 Sample database can be copied to help you build your own database. It is located in EncycloViewer external path storage : /sdcard/Android/data/com.avlweb.encycloviewer/files/Default/
 
+You can put your database where you want but if you want to keep it even if you delete EncycloViewer application, I advise you to put it in /sdcard/Documents/.
